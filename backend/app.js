@@ -10,11 +10,8 @@ const adminRoutes = require("./routes/admin.routes");
 const userRoutes = require("./routes/user.routes");
 const doctorRoutes = require("./routes/doctor.routes");
 const pharmacyRoutes = require("./routes/pharmacy.routes");
-const orderRoutes = require("./routes/order.routes");
 const emergencyRoutes = require("./routes/emergency.routes");
 const appointmentRoutes = require("./routes/appointment.routes");
-const medicineRoutes = require("./routes/medicine.routes");
-const prescriptionRoutes = require("./routes/prescription.routes");
 
 // Create Express app
 const app = express();
@@ -34,19 +31,22 @@ const corsOptions = {
 };
 app.use(cors(corsOptions));
 
-// API Routes
+/* =====================================================
+   API ROUTES
+===================================================== */
+
 app.use("/api/auth", authRoutes);
 app.use("/api/admin", adminRoutes);
 app.use("/api/user", userRoutes);
 app.use("/api/doctor", doctorRoutes);
 app.use("/api/pharmacy", pharmacyRoutes);
-app.use("/api/orders", orderRoutes);
 app.use("/api/emergency", emergencyRoutes);
 app.use("/api/appointments", appointmentRoutes);
-app.use("/api/medicines", medicineRoutes);
-app.use("/api/prescriptions", prescriptionRoutes);
 
-// Health check route
+/* =====================================================
+   HEALTH CHECK
+===================================================== */
+
 app.get("/health", (req, res) => {
   res.status(200).json({
     success: true,
@@ -55,30 +55,32 @@ app.get("/health", (req, res) => {
   });
 });
 
-// Root route
+/* =====================================================
+   ROOT ROUTE
+===================================================== */
+
 app.get("/", (req, res) => {
   res.status(200).json({
     success: true,
     message: "Welcome to AIPP Healthcare API",
-    version: "1.0.0",
+    version: "2.0.0",
     endpoints: {
       auth: "/api/auth",
       admin: "/api/admin",
       user: "/api/user",
       doctor: "/api/doctor",
       pharmacy: "/api/pharmacy",
-      orders: "/api/orders",
       emergency: "/api/emergency",
       appointments: "/api/appointments",
-      medicines: "/api/medicines",
     },
   });
 });
 
-// 404 handler
-app.use(notFound);
+/* =====================================================
+   ERROR HANDLING
+===================================================== */
 
-// Error handler
+app.use(notFound);
 app.use(errorHandler);
 
 module.exports = app;

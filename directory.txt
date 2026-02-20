@@ -8,6 +8,7 @@ AIPP/
 │   │
 │   ├── models/
 │   │   ├── User.model.js
+│   │   ├── RoleRequest.model.js
 │   │   ├── Doctor.model.js
 │   │   ├── Pharmacy.model.js
 │   │   ├── Order.model.js
@@ -17,19 +18,26 @@ AIPP/
 │   ├── controllers/
 │   │   ├── auth.controller.js
 │   │   ├── admin.controller.js
+│   │   ├── appointment.controller.js
 │   │   ├── user.controller.js
 │   │   ├── doctor.controller.js
 │   │   ├── pharmacy.controller.js
+│   │   ├── prescription.controller.js
+│   │   ├── roleRequest.controller.js
+│   │   ├── medicine.controller.js
 │   │   ├── order.controller.js
 │   │   └── emergency.controller.js
 │   │
 │   │
 │   ├── routes/
 │   │   ├── auth.routes.js
+│   │   ├── Appointment.routes.js
 │   │   ├── admin.routes.js
 │   │   ├── user.routes.js
 │   │   ├── doctor.routes.js
 │   │   ├── pharmacy.routes.js
+│   │   ├── medicine.routes.js
+│   │   ├── prescription.routes.js
 │   │   ├── order.routes.js
 │   │   └── emergency.routes.js
 │   │

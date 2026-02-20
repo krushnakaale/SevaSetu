@@ -1,6 +1,6 @@
 import { useState } from "react";
 import React from "react";
-import { sendSOS } from "../../api/emergency";
+import { sendSOS } from "../../api/emergency.api";
 
 export default function SOSButton() {
   const [sending, setSending] = useState(false);

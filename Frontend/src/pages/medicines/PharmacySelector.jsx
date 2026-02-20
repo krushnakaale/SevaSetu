@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { getPharmacies } from "../../api/pharmacy";
+import { getPharmacies } from "../../api/pharmacy.api";
 import {
   FaStar,
   FaCheckCircle,

@@ -1,6 +1,6 @@
 import { useState } from "react";
 import React from "react";
-import { shareLiveLocation } from "../../api/emergency";
+import { shareLiveLocation } from "../../api/emergency.api";
 
 export default function LiveLocationShare() {
   const [loading, setLoading] = useState(false);

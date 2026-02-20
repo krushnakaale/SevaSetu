@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { createAppointment } from "../../api/appointments";
+import { createAppointment } from "../../api/appointments.api";
 
 export default function AppointmentModal({ doctor, onClose }) {
   const [date, setDate] = useState("");

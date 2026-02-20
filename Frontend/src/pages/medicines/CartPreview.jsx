@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { FaShoppingCart } from "react-icons/fa";
 import React from "react";
-import { createOrder } from "../../api/order"; // connect backend
+import { createOrder } from "../../api/orders.api"; // connect backend
 
 export default function CartPreview({ user, pharmacyId }) {
   const [cartItems, setCartItems] = useState([]);

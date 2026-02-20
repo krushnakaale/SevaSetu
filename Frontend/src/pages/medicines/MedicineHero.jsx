@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { searchMedicines } from "../../api/medicine"; // import your API helper
+import { searchMedicines } from "../../api/pharmacy.api"; // import your API helper
 import MedicineList from "../medicines/MedicineList"; // component to display results
 
 export default function Hero() {

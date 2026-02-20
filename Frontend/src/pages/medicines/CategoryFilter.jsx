@@ -8,7 +8,7 @@ import {
 } from "react-icons/fa";
 import React, { useState } from "react";
 import MedicineList from "../medicines/MedicineList"; // Component to display medicines
-import { getAllMedicines } from "../../api/medicine"; // Backend API helper
+import { getAllMedicines } from "../../api/pharmacy.api"; // Backend API helper
 
 const categories = [
   { name: "Tablets", icon: <FaPills /> },

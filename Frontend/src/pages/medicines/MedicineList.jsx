@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { getAllMedicines } from "../../api/medicine";
+import { getAllMedicines } from "../../api/pharmacy.api";
 import MedicineCard from "./MedicineCard";
 
 export default function MedicineList() {
