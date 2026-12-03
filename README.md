@@ -18,6 +18,16 @@ A full-stack healthcare platform for doctor appointments, pharmacy workflows, he
 
 SevaSetu brings healthcare-related interactions together through a React frontend and Express REST API backed by MongoDB. It is a development project, not a verified clinical or emergency-response service.
 
+## Healthcare video preview
+
+<div align="center">
+
+<a href="https://github.com/krushnakaale/SevaSetu/blob/main/Frontend/public/videos/health.mp4"><img src="Frontend/public/images/health.png" alt="Watch healthcare video" width="650"></a>
+
+[▶ Watch healthcare video (MP4)](https://github.com/krushnakaale/SevaSetu/blob/main/Frontend/public/videos/health.mp4)
+
+</div>
+
 ## Features
 
 | Module | Scope |
