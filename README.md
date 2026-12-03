@@ -10,7 +10,7 @@ A full-stack healthcare platform for doctor appointments, pharmacy workflows, he
 [![MongoDB](https://img.shields.io/badge/MongoDB-Database-47A248?style=for-the-badge&logo=mongodb)](backend/)
 [![MIT](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
 
-[Features](#features) · [Technology](#technology) · [Setup](#getting-started) · [Developer](#developer)
+[Features](#features) · [Technology](#technology) · [Setup](#getting-started) · [Developer](#about-the-developer)
 
 </div>
 
@@ -147,13 +147,32 @@ See [backend/routes](backend/routes) for endpoint definitions and access require
 
 Fork the repository, create a feature branch and submit a pull request with a description and testing notes.
 
-## Developer
+## About the Developer
 
-**Krushna Kale**
+<div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-krushnakaale-181717?style=flat-square&logo=github)](https://github.com/krushnakaale)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-krushnakaale-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/krushnakaale/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=flat-square&logo=vercel)](https://krushnakaale.vercel.app/)
+### Krushna Kale
+
+**Computer Science & Engineering | Full-Stack Development | Python | Automation**
+
+</div>
+
+I'm **Krushna Kale**, a Computer Science and Engineering student with an interest in building practical, user-focused applications. My technical interests include full-stack web development, Python programming, automation, database systems, and application security.
+
+SevaSetu reflects my interest in applying technology to real-world challenges by bringing healthcare-related services into a unified digital platform. Through this project, I explore frontend design, backend architecture, API integration, authentication, and database management.
+
+### Connect with me
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-krushnakaale-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/krushnakaale)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-krushnakaale-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krushnakaale/)
+[![Instagram](https://img.shields.io/badge/Instagram-krushnakaale-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/krushnakaale/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Website-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://krushnakaale.vercel.app/)
+
+</div>
+
+Open to learning, collaboration, and meaningful open-source contributions.
 
 ## License
 
